@@ -84,7 +84,9 @@ This feature is implemented as a Plugin API (UploadAPI).
 ## Calendar supported
 WiseOwlChat understands today's date, but it doesn't necessarily remember dates, days of the week, and holidays completely.  
 WiseOwlChat can retrieve a calendar for the desired period with holiday information.  
-This feature is implemented as a plugin API (HolidayCalendarAPI).  
+This feature is implemented as a plugin API (HolidayCalendarAPI). 
+ 
+**However, for now, it only supports the Japanese calendar.**  
 
 ## Python script execution is supported.
 Please set the path to Python's DLL in the environment variable `PYTHONNET_PYDLL` in advance.  
