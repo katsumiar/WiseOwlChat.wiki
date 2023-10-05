@@ -78,6 +78,8 @@ WiseOwlChat launches a dedicated website as localhost when it starts.
 Bots can upload files to this site's dedicated storage.  
 Users can also download files from this site.  
 This feature is implemented as a Plugin API (UploadAPI).  
+  
+![upload_sample](https://github.com/katsumiar/WiseOwlChat/assets/63950487/258a330e-662b-4f4d-ada1-aaa802cc07b8)  
 
 ## Calendar supported
 WiseOwlChat understands today's date, but it doesn't necessarily remember dates, days of the week, and holidays completely.  
@@ -89,7 +91,10 @@ Please set the path to Python's DLL in the environment variable `PYTHONNET_PYDLL
 Make sure to pre-install useful modules like `sympy`.  
 This feature provides LLM with reliable computational capabilities.  
 This feature is implemented as a Plugin API (PythonInterpreterAPI).  
-**This feature is recommended to be run within a sandbox.**
+  
+*When you enable the plugin and request a calculation, LLM will execute a Python script to perform the computation. If it doesn't use Python, you can ask by saying, 'Please double-check the calculation.' and it might recalculate for you.*  
+  
+**This feature is recommended to be run within a sandbox.**  
 
 ## Works with the website.
 WiseOwlChat launches a dedicated website as localhost at startup.  
